@@ -3,10 +3,13 @@
 :root {
   --background: #080810;
   --foreground: #f4f4f7;
-  --primary: #6366f1;
-  --primary-glow: rgba(99, 102, 241, 0.15);
-  --quantum-blue: #00d2ff;
-  --quantum-purple: #7928ca;
+  --primary: #12AAFF;
+  --primary-glow: rgba(18, 170, 255, 0.15);
+  --quantum-blue: #12AAFF;
+  --quantum-purple: #1B4F72;
+  --arbitrum-blue: #12AAFF;
+  --arbitrum-dark: #213147;
+  --arbitrum-light: #96BEDC;
   --success: #10b981;
   --danger: #ef4444;
 }
@@ -17,6 +20,9 @@
   --color-primary: var(--primary);
   --color-quantum-blue: var(--quantum-blue);
   --color-quantum-purple: var(--quantum-purple);
+  --color-arbitrum-blue: var(--arbitrum-blue);
+  --color-arbitrum-dark: var(--arbitrum-dark);
+  --color-arbitrum-light: var(--arbitrum-light);
   --color-success: var(--success);
   --color-danger: var(--danger);
 }
@@ -41,7 +47,7 @@ body {
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(99, 102, 241, 0.4);
+  background: rgba(18, 170, 255, 0.4);
 }
 
 /* Glassmorphism Styles */
@@ -61,8 +67,8 @@ body {
 }
 
 .glass-card:hover {
-  border-color: rgba(99, 102, 241, 0.25);
-  box-shadow: 0 0 25px rgba(99, 102, 241, 0.1);
+  border-color: rgba(18, 170, 255, 0.25);
+  box-shadow: 0 0 25px rgba(18, 170, 255, 0.1);
   transform: translateY(-2px);
 }
 
@@ -95,7 +101,7 @@ body {
 }
 
 .gradient-text {
-  background: linear-gradient(90deg, #00d2ff, #7928ca, #6366f1);
+  background: linear-gradient(90deg, #12AAFF, #1B4F72, #96BEDC);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -120,14 +126,14 @@ body {
 }
 
 .lattice-dot.active {
-  background: #00d2ff;
-  box-shadow: 0 0 10px #00d2ff, 0 0 20px rgba(0, 210, 255, 0.5);
+  background: #12AAFF;
+  box-shadow: 0 0 10px #12AAFF, 0 0 20px rgba(18, 170, 255, 0.5);
   transform: scale(1.5);
 }
 
 .lattice-dot.signing {
-  background: #7928ca;
-  box-shadow: 0 0 10px #7928ca, 0 0 20px rgba(121, 40, 202, 0.5);
+  background: #1B4F72;
+  box-shadow: 0 0 10px #1B4F72, 0 0 20px rgba(27, 79, 114, 0.5);
   transform: scale(1.5);
 }
 
@@ -140,4 +146,10 @@ body {
 .connection-line {
   stroke-dasharray: 1000;
   animation: draw-line 5s linear infinite;
+}
+
+/* Arbitrum Badge */
+.arbitrum-badge {
+  background: linear-gradient(135deg, #213147 0%, #12AAFF 100%);
+  border: 1px solid rgba(18, 170, 255, 0.3);
 }

@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SentryPQ | Kuantum Sonrası Akıllı Cüzdan",
-  description: "NIST onaylı ML-DSA-65 (CRYSTALS-Dilithium) ve ERC-4337 Hesap Soyutlama ile korunan kuantum sonrası kripto cüzdanı ve interaktif görsel simülatör.",
+  title: "SentryPQ × Arbitrum | Post-Quantum Smart Wallet on Arbitrum L2",
+  description: "The first post-quantum ERC-4337 Account Abstraction wallet on Arbitrum. Secured by NIST-standard ML-DSA-65 (FIPS 204) lattice-based cryptography, compiled to WebAssembly from pure Rust. Open-source public good.",
 };
 
 export default function RootLayout({
@@ -23,7 +23,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="tr" className="h-full">
+    <html lang="en" className="h-full">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

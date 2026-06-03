@@ -308,9 +308,9 @@ export default function WalletDashboard() {
 
   return (
     <div className="flex-grow flex flex-col min-h-screen grid-bg relative">
-      {/* Background radial glow */}
-      <div className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-[#7928ca] opacity-20 rounded-full blur-[120px] pointer-events-none quantum-glow"></div>
-      <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-[#6366f1] opacity-15 rounded-full blur-[120px] pointer-events-none quantum-glow"></div>
+      {/* Background radial glow - Arbitrum Blue */}
+      <div className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-[#12AAFF] opacity-20 rounded-full blur-[120px] pointer-events-none quantum-glow"></div>
+      <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-[#213147] opacity-25 rounded-full blur-[120px] pointer-events-none quantum-glow"></div>
 
       {/* Main Header */}
       <header className="glass-panel border-b border-white/5 py-4 px-6 md:px-12 flex justify-between items-center z-10 sticky top-0">
@@ -319,10 +319,10 @@ export default function WalletDashboard() {
             <Shield className="w-6 h-6 text-quantum-blue" />
           </div>
           <div>
-            <h1 className="text-xl font-bold font-['Outfit'] tracking-wider bg-gradient-to-r from-quantum-blue to-primary bg-clip-text text-transparent">
-              SentryPQ
+            <h1 className="text-xl font-bold font-['Outfit'] tracking-wider bg-gradient-to-r from-[#12AAFF] to-[#96BEDC] bg-clip-text text-transparent">
+              SentryPQ <span className="text-white/30 text-sm">×</span> <span className="bg-gradient-to-r from-[#12AAFF] to-[#96BEDC] bg-clip-text text-transparent">Arbitrum</span>
             </h1>
-            <p className="text-[10px] text-white/40 tracking-widest uppercase">Post-Quantum Cryptography</p>
+            <p className="text-[10px] text-white/40 tracking-widest uppercase">Post-Quantum Cryptography on Arbitrum L2</p>
           </div>
         </div>
 
@@ -488,8 +488,9 @@ export default function WalletDashboard() {
                       <p className="text-[10px] text-white/40 uppercase font-semibold tracking-wider">Available Balance</p>
                       <p className="text-3xl font-extrabold font-['Outfit'] mt-1">100.00 <span className="text-sm font-bold text-white/50">ETH</span></p>
                     </div>
-                    <div className="bg-white/5 px-3 py-1.5 rounded-xl text-xs text-white/60 font-mono">
-                      L2 Testnet
+                    <div className="arbitrum-badge px-3 py-1.5 rounded-xl text-xs text-white font-semibold flex items-center space-x-1.5">
+                      <svg width="14" height="14" viewBox="0 0 40 40" fill="none"><path d="M20 40c11.046 0 20-8.954 20-20S31.046 0 20 0 0 8.954 0 20s8.954 20 20 20z" fill="#213147"/><path d="M24.2 24.7l1.5 4.5 4.1-2.4-2.7-8.1-2.9 6zm-3.3-9.9l-3.8 11.3 4.5 2.6 4.3-12.8-5-.1z" fill="#12AAFF"/><path d="M10.2 26.8l4.1 2.4 1.5-4.5-2.9-6-2.7 8.1z" fill="#96BEDC"/></svg>
+                      <span>Arbitrum Sepolia</span>
                     </div>
                   </div>
 
@@ -569,9 +570,9 @@ export default function WalletDashboard() {
                       <p className="text-[10px] text-white/40">NIST Standard</p>
                     </div>
                     <div className="bg-white/5 p-3 rounded-2xl border border-white/5">
-                      <Layers className="w-5 h-5 text-primary mb-1" />
+                      <Layers className="w-5 h-5 text-[#12AAFF] mb-1" />
                       <p className="text-xs font-semibold">ERC-4337</p>
-                      <p className="text-[10px] text-white/40">Account Abstraction</p>
+                      <p className="text-[10px] text-white/40">on Arbitrum L2</p>
                     </div>
                     <div className="bg-white/5 p-3 rounded-2xl border border-white/5">
                       <Zap className="w-5 h-5 text-quantum-purple mb-1" />
@@ -879,7 +880,7 @@ export default function WalletDashboard() {
 
       {/* Main Footer */}
       <footer className="glass-panel border-t border-white/5 py-4 text-center text-xs text-white/30 z-10">
-        <p>© 2026 SentryPQ. Post-Quantum Wallet Development Sandbox.</p>
+        <p>© 2026 SentryPQ × Arbitrum. Post-Quantum Infrastructure for the Arbitrum Ecosystem. Open-source public good.</p>
       </footer>
     </div>
   );
